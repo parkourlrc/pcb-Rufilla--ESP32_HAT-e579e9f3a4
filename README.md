@@ -1,6 +1,6 @@
 # ESP32 RPi PCB Project
 
-PCB files created in KiCad for an ESP32-C6 mounted on a PPi Zero HAT
+PCB files created in KiCad for an ESP32-C6 mounted on a Raspberry Pi Zero HAT
 
 ![ESP32 HAT](esp32_HAT.png)
 
