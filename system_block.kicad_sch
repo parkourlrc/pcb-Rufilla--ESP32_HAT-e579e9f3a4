@@ -1,0 +1,14 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "826cbf22-dded-4b5e-a0a8-fe845639824e")
+	(paper "A2")
+	(title_block
+		(title "ESP32-C6-DevKitM-1")
+		(date "2024-11-26")
+		(rev "1")
+		(company "Rufilla")
+	)
+	(lib_symbols)
+)
